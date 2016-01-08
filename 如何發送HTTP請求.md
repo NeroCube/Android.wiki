@@ -1,6 +1,8 @@
 功能說明
 --
 對特定的URL發送POST或GET請求
+Implement
+--
 
 AndroidManifest
 --
