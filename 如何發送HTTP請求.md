@@ -5,13 +5,10 @@
 AndroidManifest
 --
 - `<uses-permission android:name="android.permission.INTERNET"/>`
-- `<uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>`
-- `<uses-permission android:name="android.permission.ACCESS_WIFI_STATE"/>`
 
 Dependencies 
 -- 
 ### Gradle
-- `compile 'com.android.support:appcompat-v7:22.2.0'`
 - `compile 'org.apache.httpcomponents:httpclient:4.5'`
 
 Issues
