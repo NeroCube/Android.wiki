@@ -10,8 +10,9 @@ AndroidManifest
 Dependencies 
 -- 
 ### Gradle
- * `compile 'com.android.support:appcompat-v7:22.2.0'`
- * `compile 'org.apache.httpcomponents:httpclient:4.5'`
+* `compile 'com.android.support:appcompat-v7:22.2.0'`
+* `compile 'org.apache.httpcomponents:httpclient:4.5'`
+* `compile 'com.mcxiaoke.volley:library:1.0.+'`
 
 Issues
 -- 
