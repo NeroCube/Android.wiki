@@ -8,7 +8,6 @@ AndroidManifest
 
 Dependencies 
 -- 
-### Gradle
 - `compile 'org.apache.httpcomponents:httpclient:4.5'`
 
 Issues
