@@ -1,6 +1,6 @@
 功能說明
 --
-按下按鈕後對特定的URL發送POST或GET請求
+對特定的URL發送POST或GET請求
 
 AndroidManifest
 --
