@@ -15,4 +15,4 @@ Dependencies
 Issues
 -- 
 - [POST requests can be submitted twice if the server closes a connection after the request is already sent](https://github.com/nahi/httpclient/issues/142)
--[Can't import org.apache.http.HttpResponse in android studio](http://stackoverflow.com/questions/32340629/cant-import-org-apache-http-httpresponse-in-android-studio)
+- [Can't import org.apache.http.HttpResponse in android studio](http://stackoverflow.com/questions/32340629/cant-import-org-apache-http-httpresponse-in-android-studio)
