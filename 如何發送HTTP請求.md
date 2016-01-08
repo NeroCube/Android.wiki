@@ -9,7 +9,10 @@ AndroidManifest
 
 Dependencies 
 -- 
-* Gradle
-`compile 'com.android.support:appcompat-v7:22.2.0'`
+### Gradle
+ * `compile 'com.android.support:appcompat-v7:22.2.0'`
+ * `compile 'org.apache.httpcomponents:httpclient:4.5'`
 
-` compile 'org.apache.httpcomponents:httpclient:4.5'`
+Issues
+-- 
+* [POST requests can be submitted twice if the server closes a connection after the request is already sent](https://github.com/nahi/httpclient/issues/142)
