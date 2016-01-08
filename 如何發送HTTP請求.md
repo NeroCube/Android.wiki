@@ -1,0 +1,15 @@
+功能說明
+--
+按下按鈕後對特定的URL發送POST或GET請求
+
+AndroidManifest
+--
+* [網路權限](http://developer.android.com/reference/android/Manifest.permission.html#INTERNET)
+`<uses-permission android:name="android.permission.INTERNET"/>`
+
+Dependencies 
+-- 
+* Gradle
+`compile 'com.android.support:appcompat-v7:22.2.0'`
+
+` compile 'org.apache.httpcomponents:httpclient:4.5'`
