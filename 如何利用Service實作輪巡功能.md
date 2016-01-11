@@ -5,4 +5,5 @@ Implement
 --
 AndroidManifest
 --
-`<uses-permission android:name="android.permission.WAKE_LOCK" />`
+- `<uses-permission android:name="android.permission.WAKE_LOCK" />`
+- `<service android:name=".MyService" android:enabled="true" > </service>`
