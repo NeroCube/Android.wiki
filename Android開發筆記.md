@@ -18,3 +18,7 @@
 * [如何使用SharedPreferences暫存資料]()
 * [如何利用Service實作輪巡功能]()
 * [如何利用Broadcast實作廣播功能]()
+
+問題討論
+-- 
+* [如何在左上角給子Activity加一個返回按鈕](http://blog.csdn.net/mengweiqi33/article/details/41285699)
