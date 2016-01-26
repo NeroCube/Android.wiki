@@ -3,6 +3,8 @@
 --
 這個筆記主要是紀錄Android開發時使用到的元件與遇到的問題、須注意的事項。
 
+[Google官方學習指南](https://developer.android.com/intl/zh-tw/training/index.html)
+
 開發環境
 --
 * Android Studio
