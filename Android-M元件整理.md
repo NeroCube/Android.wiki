@@ -11,3 +11,4 @@ Google官方文件
 * [從 ActionBar轉換到Toolbar](http://blog.tonycube.com/2015/06/toolbar-demo-toolbar-actionbar-android-5.html)
 * [更改返回按鈕的圖標](http://blog.csdn.net/zzzzyu/article/details/40072819)
 * [Android M新控件之AppBarLayout，NavigationView，CoordinatorLayout，CollapsingToolbarLayout的使用](http://blog.csdn.net/feiduclear_up/article/details/46514791)
+* [ Android M新控件之FloatingActionButton，TextInputLayout，Snackbar，TabLayout的使用](http://blog.csdn.net/feiduclear_up/article/details/46500865)
