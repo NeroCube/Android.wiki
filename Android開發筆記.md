@@ -23,4 +23,4 @@
 
 問題討論
 -- 
-* [如何修改ic_launcher.png](http://stackoverflow.com/questions/17371470/changing-ic-launcher-png-in-android-studio
+* [如何修改ic_launcher.png](http://stackoverflow.com/questions/17371470/changing-ic-launcher-png-in-android-studio)
