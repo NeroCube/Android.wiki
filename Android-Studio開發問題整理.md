@@ -1,5 +1,5 @@
 Android Studio修改專案名稱
--- 
+--
 - [android studio修改包名](http://www.oschina.net/question/2003802_226702?fromerr=8WdCfEJY)
 - [How to change package name in android studio?](http://stackoverflow.com/questions/25848046/how-to-change-package-name-in-android-studio)
 
