@@ -12,3 +12,4 @@ Google官方文件
 * [更改返回按鈕的圖標](http://blog.csdn.net/zzzzyu/article/details/40072819)
 * [Android M新控件之AppBarLayout，NavigationView，CoordinatorLayout，CollapsingToolbarLayout的使用](http://blog.csdn.net/feiduclear_up/article/details/46514791)
 * [ Android M新控件之FloatingActionButton，TextInputLayout，Snackbar，TabLayout的使用](http://blog.csdn.net/feiduclear_up/article/details/46500865)
+* [Google推薦的圖片加載庫Glide介紹](http://www.jcodecraeer.com/a/anzhuokaifa/androidkaifa/2015/0327/2650.html)
