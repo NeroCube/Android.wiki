@@ -13,3 +13,4 @@ Google官方文件
 * [Android M新控件之AppBarLayout，NavigationView，CoordinatorLayout，CollapsingToolbarLayout的使用](http://blog.csdn.net/feiduclear_up/article/details/46514791)
 * [ Android M新控件之FloatingActionButton，TextInputLayout，Snackbar，TabLayout的使用](http://blog.csdn.net/feiduclear_up/article/details/46500865)
 * [Google推薦的圖片加載庫Glide介紹](http://www.jcodecraeer.com/a/anzhuokaifa/androidkaifa/2015/0327/2650.html)
+*[Android的材料設計兼容庫（Design Support Library）](http://www.jcodecraeer.com/a/anzhuokaifa/developer/2015/0531/2958.html)
