@@ -22,3 +22,4 @@
 問題討論
 -- 
 * [如何在左上角給子Activity加一個返回按鈕](http://blog.csdn.net/mengweiqi33/article/details/41285699)
+* [如何修改ic_launcher.png](http://stackoverflow.com/questions/17371470/changing-ic-launcher-png-in-android-studio)
