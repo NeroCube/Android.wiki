@@ -24,3 +24,4 @@
 問題討論
 -- 
 * [如何修改ic_launcher.png](http://stackoverflow.com/questions/17371470/changing-ic-launcher-png-in-android-studio)
+* [ Android任務和返回棧完全解析](http://blog.csdn.net/guolin_blog/article/details/41087993)
