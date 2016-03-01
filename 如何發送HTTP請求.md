@@ -1,6 +1,9 @@
 功能說明
 --
 對特定的URL發送POST或GET請求
+
+[23以上版本](http://stackoverflow.com/questions/32153318/httpclient-wont-import-in-android-studio)
+
 Implement
 --
 
